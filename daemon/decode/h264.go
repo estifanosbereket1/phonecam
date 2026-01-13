@@ -124,4 +124,4 @@ func (d *Decoder) Close() {
 	if d.context != nil {
 		C.avcodec_free_context(&d.context)
 	}
-}
+}# updated
