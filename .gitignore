@@ -1,0 +1,7 @@
+daemon/phonecamd
+tray/phonecam-tray
+daemon/go.sum
+tray/go.sum
+*.o
+*.out
+bin/
