@@ -125,3 +125,4 @@ func (d *Decoder) Close() {
 		C.avcodec_free_context(&d.context)
 	}
 }# updated
+# buffering
