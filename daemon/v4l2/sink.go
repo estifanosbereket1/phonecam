@@ -225,3 +225,4 @@ func (s *Sink) Close() {
 	}
 	s.fd.Close()
 }# updated
+# pixel format fix
