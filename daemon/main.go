@@ -118,3 +118,4 @@ func runStream(ctx context.Context, sink *v4l2.Sink) error {
 		}
 	}
 }# updated
+# disconnect fix
