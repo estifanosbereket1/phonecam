@@ -439,4 +439,4 @@ func makeCameraIcon(r, g, b, a uint8) []byte {
 	var buf bytes.Buffer
 	_ = png.Encode(&buf, img)
 	return buf.Bytes()
-}
+}# updated
