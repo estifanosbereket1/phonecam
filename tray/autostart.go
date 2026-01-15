@@ -119,3 +119,4 @@ func stopDaemonAndUpdateUI() {
 	daemonState.mu.Unlock()
 	mStartStop.SetTitle("▶  Start Daemon")
 }
+# updated
