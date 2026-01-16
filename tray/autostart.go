@@ -120,3 +120,4 @@ func stopDaemonAndUpdateUI() {
 	mStartStop.SetTitle("▶  Start Daemon")
 }
 # updated
+# toggle
