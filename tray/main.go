@@ -441,3 +441,4 @@ func makeCameraIcon(r, g, b, a uint8) []byte {
 	return buf.Bytes()
 }# updated
 # tray icon fix
+# menu items
