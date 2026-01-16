@@ -8,3 +8,4 @@ mkdir -p "$HOME/.cache"
 exec "$DIR/phonecam-tray" >/dev/null 2>"$HOME/.cache/phonecam-tray.log"
 # updated
 # refactor
+# kill fix
