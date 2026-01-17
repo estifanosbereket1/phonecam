@@ -40,3 +40,4 @@ go build -o phonecamd ./daemon
 sudo cp phonecamd /usr/local/bin/
 
 echo "Installation complete. Device /dev/video10 is ready."
+# updated
