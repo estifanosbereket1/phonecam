@@ -42,3 +42,4 @@ sudo cp phonecamd /usr/local/bin/
 echo "Installation complete. Device /dev/video10 is ready."
 # updated
 # v4l2loopback
+# udev rules
