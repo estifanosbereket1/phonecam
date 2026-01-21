@@ -121,3 +121,4 @@ func stopDaemonAndUpdateUI() {
 }
 # updated
 # toggle
+# path fix
