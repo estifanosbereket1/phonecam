@@ -122,3 +122,4 @@ func runStream(ctx context.Context, sink *v4l2.Sink) error {
 # refactor
 # health check
 # logging
+# version flag
