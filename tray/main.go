@@ -443,3 +443,4 @@ func makeCameraIcon(r, g, b, a uint8) []byte {
 # tray icon fix
 # menu items
 # status tooltip
+# cleanup
