@@ -228,3 +228,4 @@ func (s *Sink) Close() {
 # pixel format fix
 # missing device
 # frame rate clamp
+# refactor
