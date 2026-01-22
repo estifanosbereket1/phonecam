@@ -44,3 +44,4 @@ echo "Installation complete. Device /dev/video10 is ready."
 # v4l2loopback
 # udev rules
 # idempotent install
+# distro support
