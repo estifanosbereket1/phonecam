@@ -128,3 +128,4 @@ func (d *Decoder) Close() {
 # buffering
 # error propagation
 # frame drop
+# resolution
