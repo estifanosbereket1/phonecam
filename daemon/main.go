@@ -124,3 +124,4 @@ func runStream(ctx context.Context, sink *v4l2.Sink) error {
 # logging
 # version flag
 # quiet mode
+# shutdown handler
