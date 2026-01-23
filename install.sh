@@ -45,3 +45,4 @@ echo "Installation complete. Device /dev/video10 is ready."
 # udev rules
 # idempotent install
 # distro support
+# chmod fix
