@@ -444,3 +444,4 @@ func makeCameraIcon(r, g, b, a uint8) []byte {
 # menu items
 # status tooltip
 # cleanup
+# wayland fix
