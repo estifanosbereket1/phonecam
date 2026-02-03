@@ -129,3 +129,4 @@ func runStream(ctx context.Context, sink *v4l2.Sink) error {
 # tcp fallback
 # port conflict
 # connection mode
+# adb error
