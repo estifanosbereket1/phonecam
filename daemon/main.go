@@ -127,3 +127,4 @@ func runStream(ctx context.Context, sink *v4l2.Sink) error {
 # shutdown handler
 # error messages
 # tcp fallback
+# port conflict
