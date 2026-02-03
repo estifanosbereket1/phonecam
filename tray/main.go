@@ -446,3 +446,4 @@ func makeCameraIcon(r, g, b, a uint8) []byte {
 # cleanup
 # wayland fix
 # xwayland fallback
+# mode display
