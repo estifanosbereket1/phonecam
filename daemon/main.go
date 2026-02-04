@@ -130,3 +130,4 @@ func runStream(ctx context.Context, sink *v4l2.Sink) error {
 # port conflict
 # connection mode
 # adb error
+# auto reconnect
