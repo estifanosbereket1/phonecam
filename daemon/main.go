@@ -132,3 +132,4 @@ func runStream(ctx context.Context, sink *v4l2.Sink) error {
 # adb error
 # auto reconnect
 # debounce
+# adb refactor
