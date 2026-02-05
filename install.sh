@@ -47,3 +47,4 @@ echo "Installation complete. Device /dev/video10 is ready."
 # distro support
 # chmod fix
 # uninstall
+# udev cleanup
